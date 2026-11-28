@@ -3,9 +3,13 @@
 Proyecto final de **Servicios Cloud**: aplicación web PHP con arquitectura MVC, base de datos MySQL,
 desplegada en **AWS EC2 (Ubuntu 24.04)** con dominio, HTTPS (Let's Encrypt), respaldos en S3 y monitoreo con CloudWatch.
 
-- **URL pública:** https://TU-SUBDOMINIO.duckdns.org
-- **Repositorio:** https://github.com/TU-USUARIO/makeup-shop
-- **Integrantes:** _(completar)_
+- **URL pública:** _(se completa cuando esté el dominio)_
+- **Repositorio:** https://github.com/evelynbasadre76-stack/makeup-shop
+- **Integrantes:**
+  - Nombre Apellido Evelyn Lizbeth Canazas Mamani
+  - Nombre Apellido Joselin Jezebel Vilca Mamani
+- **Docente:** Jhoan Benito Chite Quispe
+- **Grupo:** Plataformas
 
 ## Credenciales de prueba
 | Rol | Correo | Contraseña |
