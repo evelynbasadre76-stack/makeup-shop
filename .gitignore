@@ -1,0 +1,22 @@
+# Credenciales y configuración local
+.env
+
+# Dependencias, logs y respaldos
+/vendor/
+storage/logs/*
+storage/backups/*
+!storage/logs/.gitkeep
+!storage/backups/.gitkeep
+
+# Archivos subidos por usuarios (comprobantes de pago con datos personales)
+public/assets/img/comprobantes/*
+!public/assets/img/comprobantes/.gitkeep
+!public/assets/img/comprobantes/.htaccess
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.pem
+*.ppk

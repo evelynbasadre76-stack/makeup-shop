@@ -1,0 +1,134 @@
+/* ============================================================
+   Tema rosa para Makeup Shop (se carga DESPUÉS de AdminLTE)
+   Para cambiar los colores, edita solo estas variables.
+   ============================================================ */
+:root {
+  --rosa:          #d63384;
+  --rosa-claro:    #e85aa4;
+  --rosa-oscuro:   #a61e69;
+  --rosa-profundo: #7d1650;
+  --rosa-fondo:    #fdf2f7;
+  --rosa-suave:    #fde7f1;
+  --naranja:       #fd7e14;
+}
+
+/* ---------- Fondo y enlaces ---------- */
+body,
+.content-wrapper { background: var(--rosa-fondo); }
+a { color: var(--rosa); }
+a:hover { color: var(--rosa-oscuro); }
+
+/* ---------- Barra superior del panel ---------- */
+.sidebar-mini .main-header.navbar {
+  background: linear-gradient(90deg, var(--rosa), var(--naranja));
+  border-bottom: 0;
+}
+.sidebar-mini .main-header .nav-link,
+.sidebar-mini .main-header .navbar-nav .nav-link { color: #fff !important; }
+.sidebar-mini .main-header .nav-link:hover { color: #ffe3f0 !important; }
+
+/* ---------- Menú lateral ---------- */
+.main-sidebar,
+[class*="sidebar-dark-"] {
+  background: linear-gradient(180deg, var(--rosa-oscuro) 0%, var(--rosa-profundo) 100%);
+}
+.brand-link {
+  color: #fff !important;
+  border-bottom: 1px solid rgba(255, 255, 255, .25) !important;
+}
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link { color: #ffe3f0; }
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link:hover {
+  background: rgba(255, 255, 255, .15);
+  color: #fff;
+}
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active,
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active:hover {
+  background: #fff;
+  color: var(--rosa-oscuro);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .25);
+}
+
+/* ---------- Botones ---------- */
+.btn-primary { background: var(--rosa); border-color: var(--rosa); color: #fff; }
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:not(:disabled):not(.disabled):active {
+  background: var(--rosa-oscuro);
+  border-color: var(--rosa-oscuro);
+  color: #fff;
+}
+.btn-primary:focus,
+.btn-primary.focus { box-shadow: 0 0 0 .2rem rgba(214, 51, 132, .35); }
+
+/* El botón de editar pasa a naranja para combinar */
+.btn-info { background: var(--naranja); border-color: var(--naranja); color: #fff; }
+.btn-info:hover,
+.btn-info:focus { background: #e36d0a; border-color: #e36d0a; color: #fff; }
+
+/* ---------- Tarjetas y tablas ---------- */
+.card {
+  border: 0;
+  border-radius: .75rem;
+  box-shadow: 0 2px 8px rgba(166, 30, 105, .12);
+}
+.card-header { border-bottom: 1px solid #f5d0e3; }
+.card-primary.card-outline { border-top: 3px solid var(--rosa); }
+.card-primary:not(.card-outline) > .card-header { background: var(--rosa); }
+
+.table thead th {
+  background: var(--rosa-suave);
+  color: var(--rosa-oscuro);
+  border-bottom: 2px solid #f3b6d3;
+}
+.table-striped tbody tr:nth-of-type(odd) { background-color: #fff7fb; }
+.table-hover tbody tr:hover { background-color: #fff0f7; }
+
+/* ---------- Formularios ---------- */
+.form-control:focus {
+  border-color: var(--rosa);
+  box-shadow: 0 0 0 .2rem rgba(214, 51, 132, .2);
+}
+input[type="checkbox"] { accent-color: var(--rosa); }
+
+/* ---------- Etiquetas ---------- */
+.badge-info,
+.badge-primary { background: var(--rosa); color: #fff; }
+
+/* ---------- Tarjetas del dashboard ---------- */
+.small-box.bg-info {
+  background: linear-gradient(135deg, var(--rosa), var(--rosa-claro)) !important;
+}
+.small-box.bg-warning {
+  background: linear-gradient(135deg, var(--naranja), #ffa94d) !important;
+}
+.small-box.bg-info,
+.small-box.bg-warning,
+.small-box.bg-info h3, .small-box.bg-info p,
+.small-box.bg-warning h3, .small-box.bg-warning p,
+.small-box.bg-warning .small-box-footer { color: #fff !important; }
+
+/* ---------- Pantalla de login ---------- */
+.login-page {
+  background: linear-gradient(135deg, var(--rosa), var(--naranja));
+}
+.login-box .card { border-radius: 1rem; }
+.login-box .card-outline.card-primary { border-top: 4px solid var(--rosa); }
+.login-box .card-header a { color: var(--rosa); }
+
+/* ---------- Catálogo público ---------- */
+.layout-top-nav .navbar-brand b { color: var(--rosa-oscuro); }
+.layout-top-nav .main-footer { color: var(--rosa-oscuro); }
+
+/* ---------- Encabezados del menú lateral ---------- */
+.nav-sidebar .nav-header { color: rgba(255, 255, 255, .55); font-size: .75rem; letter-spacing: .08em; }
+.bg-pink, .info-box-icon.bg-pink { background-color: var(--rosa) !important; color: #fff; }
+.progress-bar.bg-pink { background-color: var(--rosa) !important; }
+.badge-pink { background-color: var(--rosa); }
+
+/* ---------- Impresión de reportes y comprobantes ---------- */
+@media print {
+  .no-print, .main-sidebar, .main-header, .main-footer, .btn { display: none !important; }
+  .content-wrapper { margin-left: 0 !important; background: #fff !important; }
+  .card { box-shadow: none !important; border: 1px solid #ddd !important; }
+  body { background: #fff !important; }
+}

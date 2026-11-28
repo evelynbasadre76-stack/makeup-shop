@@ -1,0 +1,4 @@
+# Nunca ejecutar scripts en esta carpeta (solo imágenes)
+<FilesMatch "\.(?i:php|phtml|phar)$">
+  Require all denied
+</FilesMatch>
