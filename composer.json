@@ -1,0 +1,17 @@
+{
+    "name": "makeup-shop/app",
+    "description": "Sistema de ventas de maquillaje (PHP + MVC)",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo_mysql": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
+        "ext-fileinfo": "*",
+        "ext-curl": "*"
+    },
+    "autoload": {
+        "classmap": ["app/Core", "app/Models", "app/Controllers"]
+    },
+    "config": { "optimize-autoloader": true }
+}

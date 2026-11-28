@@ -1,0 +1,5 @@
+# Uso local (XAMPP/Laragon): redirige todo a public/.
+# En el servidor (EC2) el DocumentRoot apunta directamente a public/.
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?!public/)(.*)$ public/$1 [L]
