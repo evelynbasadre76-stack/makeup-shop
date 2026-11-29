@@ -15,7 +15,7 @@ set -a; source <(grep -E '^(DB_HOST|DB_NAME|DB_USER|DB_PASS)=' "$PROYECTO/.env")
 mkdir -p "$DESTINO"
 
 # 1. Base de datos
-mysqldump --single-transaction --routines -h "$DB_HOST" -u "$DB_USER" -p"$DB_PASS" "$DB_NAME" \
+mysqldump --no-tablespaces --single-transaction --routines -h "$DB_HOST" -u "$DB_USER" -p"$DB_PASS" "$DB_NAME" \
     | gzip > "$DESTINO/db-$FECHA.sql.gz"
 
 # 2. Archivos del proyecto que no están en Git: imágenes subidas y .env
