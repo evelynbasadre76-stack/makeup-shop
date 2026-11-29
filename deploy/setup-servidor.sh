@@ -16,3 +16,4 @@ sudo systemctl restart ssh
 
 echo "Listo. Siguiente paso: crear la base de datos, copiar el proyecto a /var/www/makeup-shop (ver README, sección Despliegue)."
 sudo snap install aws-cli --classic
+sudo snap install aws-cli --classic
